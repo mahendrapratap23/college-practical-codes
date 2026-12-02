@@ -47,6 +47,9 @@ Implementations of classical algorithms with time complexity analysis and empiri
 | **07** | **Making Change (Optimized)** | `.py` | Optimal sub-structure and tabulation analysis |
 | **08** | **Graph Traversals** | `.py` | Breadth-First Search (BFS) & Depth-First Search (DFS) |
 | **09** | **Prim's Algorithm** | `.py` | Minimum Spanning Tree (MST), greedy approach |
+| **10** | **Kruskal's Algorithm** | `.py` | Minimum Spanning Tree (MST), Disjoint Set Union (Union-Find), greedy approach |
+| **11** | **Floyd-Warshall Algorithm** | `.py` | All-Pairs Shortest Path (APSP), Dynamic Programming |
+| **12** | **Travelling Salesman Problem (TSP)** | `.py` | Hamiltonian cycle optimization, Dynamic Programming (Held-Karp) |
 
 ---
 
@@ -105,7 +108,10 @@ college-practical-codes/
 │   ├── DAA_PRACTICAL_07.py             # Making Change Problem (Analysis)
 │   ├── DAA_PRACTICAL_08.py             # Graph Traversals (BFS & DFS)
 │   ├── DAA_PRACTICAL_09.py             # Prim's Algorithm (Minimum Spanning Tree)
-│   └── Practical 01-09 Read.me         # Detailed aims, complexity & sample outputs
+│   ├── DAA_PRACTICAL_10.py             # Kruskal's Algorithm (Minimum Spanning Tree)
+│   ├── DAA_PRACTICAL_11.py             # Floyd-Warshall Algorithm (All-Pairs Shortest Path)
+│   ├── DAA_PRACTICAL_12.py             # Travelling Salesman Problem (Dynamic Programming)
+│   └── Practical 01-12 Read.me         # Detailed aims, complexity & sample outputs
 │
 ├── 🤖 Machine Learning/
 │   ├── MACHINE_LEARNING_ESSENTIALS (1).ipynb  # Pandas, Matplotlib & Preprocessing

@@ -1,0 +1,20 @@
+Travelling Salesman Problem (TSP) using Dynamic Programming
+
+Aim:
+To implement a program for the Travelling Salesman Problem (TSP) in Python.
+
+Description:
+
+The Travelling Salesman Problem finds the shortest possible route that visits every city exactly once and returns to the starting city.
+This implementation uses Dynamic Programming with bitmasking (Held-Karp algorithm) to store subproblem results (current city and visited cities bitmask) and avoid redundant calculations.
+Parent pointers are tracked to reconstruct the optimal tour along with its minimum total cost.
+
+Output:
+
+Optimal Tour: 0 -> 1 -> 3 -> 2 -> 0
+Minimum Cost: 80
+Time Complexity: O(n^2 * 2^n)
+
+Conclusion:
+The Travelling Salesman Problem is successfully implemented using Dynamic Programming in Python.
+The program finds both the minimum tour cost and the optimal sequence of cities to visit.

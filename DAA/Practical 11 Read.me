@@ -1,0 +1,23 @@
+All-Pairs Shortest Path using Floyd-Warshall Algorithm
+
+Aim:
+To implement the Floyd-Warshall Algorithm for finding all-pairs shortest paths in a weighted graph using Python.
+
+Description:
+
+The Floyd-Warshall Algorithm is a dynamic programming algorithm used to find the shortest distances between every pair of vertices in a weighted directed graph.
+It iteratively considers each vertex as an intermediate vertex and updates the shortest path matrix whenever a shorter path through the intermediate vertex is found.
+The graph is represented using a 2D adjacency matrix where unreachable paths are initialized to infinity (INF).
+
+Output:
+
+Shortest Distance Matrix:
+   0    5    8    9
+ INF    0    3    4
+ INF  INF    0    1
+ INF  INF  INF    0
+Time Complexity: O(V^3)
+
+Conclusion:
+The Floyd-Warshall Algorithm is successfully implemented using Python.
+It accurately computes the shortest path distances between all pairs of vertices in O(V^3) time.
